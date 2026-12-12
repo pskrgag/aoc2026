@@ -1,2 +1,2 @@
-Printf.printf "%d\n" (Aoc2026.Day2.part2 ());
+Printf.printf "%d\n" (Aoc2026.Day3.part2 ());
 
